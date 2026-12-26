@@ -1,12 +1,11 @@
 'use client'; //obavezno za clijent komponente
 import { useState } from 'react';
 
-export default function Counter({ users }) {
+export default function Counter() {
   const [count, setCount] = useState(0);
 
   return (
     <div>
-      <p>There are {users.length} users.</p>
       <p>You clicked {count} times</p>
       <button onClick={() => setCount(count + 1)}>Click me</button>
     </div>

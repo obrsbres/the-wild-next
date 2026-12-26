@@ -1,3 +1,7 @@
+export const metadata = {
+  title: 'Guest area',
+  description: 'Account page',
+};
 export default function Page() {
   return (
     <div>

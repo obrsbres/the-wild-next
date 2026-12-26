@@ -1,3 +1,8 @@
+export const metadata = {
+  title: 'About',
+  description: 'About the Wild Oasis',
+};
+
 export default function Page() {
   return (
     <div>

@@ -1,0 +1,20 @@
+u vs kodu, u terminalu: 
+git init 
+git status
+git add -A
+git comit -m 'Initial Commit' // -m message
+git remote add origin https://GitHub.com/obrsbres/the-wild-oasis // povezivanje sa GitHub repozitorijumom
+
+git push -u origin master // slanje na git hub repozitorija -u upload master je kod mene naziv kod jonassa je main, a moze da se provali kroz git status *to je zapravo branch*
+
+pravimo fajl readme.md u src-u
+u njemu belezimo notese, kaze da svaki git repozitorij mora da ima ovakav fajl (ne znam da li je konvencija ili obaveza)
+
+comit / save  a snapshot of the current state of the repository
+
+u .gitignore fajlu se cuvaju podaci o folderima koji se ne uploaduju kao sto je node_modules ili dist
+g
+
+git pull origin master // skida sve Novosti
+
+git clone https://github.com/obrsbres/sir-za-gril-2.0.git // pravi folder i skida sve fajlove - ne moze u folder koji vec postoji tj koji ima nesto u sebi, koristiti samo za pocetno nakon kloniranja mora da se inicira da bi se napravio node-modules folder
