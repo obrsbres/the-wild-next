@@ -1,7 +1,7 @@
 export default function Home() {
   return (
-    <h1>
-      Hello Nexte<p>i ovo je promena</p>
-    </h1>
+    <div>
+      <h1>The Wild Oasis. welcome to paradise.</h1>
+    </div>
   );
 }
