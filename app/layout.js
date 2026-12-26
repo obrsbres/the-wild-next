@@ -4,6 +4,7 @@ import Navigation from './components/Navigation';
 export const metadata = {
   title: 'The Wild Oasis',
   description: 'Welcome to paradise',
+  icons: { icon: '/icon.ico' },
 };
 
 export default function RootLayout({ children }) {
