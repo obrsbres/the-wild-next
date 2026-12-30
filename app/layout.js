@@ -23,8 +23,8 @@ export default function RootLayout({ children }) {
         className={`${josefin.className} bg-primary-950 text-primary-100 min-h-screen flex flex-col `}
       >
         <Header />
-        <div className='flex-1  px-8 py-12'>
-          <main className='max-w-7xl  mx-auto  mt-24'>{children}</main>
+        <div className='flex-1  px-8 py-12 grid'>
+          <main className='max-w-7xl  mx-auto  mt-24 w-full'>{children}</main>
         </div>
         <footer>
           <p>© 2027 The Wild Oasis.</p>
